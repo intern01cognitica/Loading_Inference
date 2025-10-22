@@ -1,0 +1,246 @@
+camera_pos: 0
+cam_id: 2
+camera_pos_list:
+  - 0  # USB cam
+  - 2
+
+
+# ---------- BACKGROUND POSITIONS ----------
+background_p0:
+  window_place_x: 0
+  window_place_y: 0
+  window_size_x: 1024
+  window_size_y: 380
+  flip: 0
+  rotate: 0
+
+background_p1:
+  window_place_x: 0
+  window_place_y: 445
+  window_size_x: 430
+  window_size_y: 380
+  flip: 0
+  rotate: 1
+
+background_p2:
+  window_place_x: 650
+  window_place_y: 445
+  window_size_x: 430
+  window_size_y: 380
+  flip: 0
+  rotate: 2
+
+background_p3:
+  window_place_x: 0
+  window_place_y: 880
+  window_size_x: 1024
+  window_size_y: 380
+  flip: 1
+  rotate: 0
+
+
+# ---------- ZONE COORDINATES ----------
+p0_zone_coords:  # Front
+  red:
+    - [640, 480]
+    - [625, 280]
+    - [67, 73]
+    - [0, 480]
+  orange:
+    - [576, 360]
+    - [512, 288]
+    - [128, 288]
+    - [64, 360]
+  blue:
+    - [512, 288]
+    - [448, 240]
+    - [192, 240]
+    - [128, 288]
+  line_thickness: 2
+  num_zones: 3
+
+p1_zone_coords:  # Left
+  red:
+    - [638, 474]
+    - [632, 2]
+    - [477, 97]
+    - [462, 386]
+
+  orange:
+    - [576, 360]
+    - [512, 288]
+    - [128, 288]
+    - [64, 360]
+  blue:
+    - [512, 288]
+    - [448, 240]
+    - [192, 240]
+    - [128, 288]
+  line_thickness: 2
+  num_zones: 3
+
+p2_zone_coords:  # Right
+  red:
+    - [640, 480]
+    - [576, 360]
+    - [64, 360]
+    - [0, 480]
+  orange:
+    - [576, 360]
+    - [512, 288]
+    - [128, 288]
+    - [64, 360]
+  blue:
+    - [512, 288]
+    - [448, 240]
+    - [192, 240]
+    - [128, 288]
+  line_thickness: 2
+  num_zones: 3
+
+p3_zone_coords:  # Back
+  red:
+    - [640, 480]
+    - [576, 360]
+    - [64, 360]
+    - [0, 480]
+  orange:
+    - [576, 360]
+    - [512, 288]
+    - [128, 288]
+    - [64, 360]
+  blue:
+    - [512, 288]
+    - [448, 240]
+    - [192, 240]
+    - [128, 288]
+  line_thickness: 2
+  num_zones: 3
+
+
+# # ======================== S SERIES CAMERAS (6) ========================
+
+# # --- Backgrounds for 6 cams ---
+# background_p0:  # S Cam 1
+#   window_place_x: 0
+#   window_place_y: 0
+#   window_size_x: 640
+#   window_size_y: 490
+#   flip: 1
+#   rotate: 0
+
+# background_p1:  # S Cam 2
+#   window_place_x: 640
+#   window_place_y: 0
+#   window_size_x: 640
+#   window_size_y: 490
+#   flip: 1
+#   rotate: 0
+
+# background_p2:  # S Cam 3
+#   window_place_x: 1480
+#   window_place_y: 0
+#   window_size_x: 640
+#   window_size_y: 490
+#   flip: 1
+#   rotate: 0
+
+# background_p3:  # S Cam 4
+#   window_place_x: 0
+#   window_place_y: 552
+#   window_size_x: 640
+#   window_size_y: 490
+#   flip: 1
+#   rotate: 0
+
+# background_p4:  # S Cam 5
+#   window_place_x: 640
+#   window_place_y: 552
+#   window_size_x: 640
+#   window_size_y: 490
+#   flip: 1
+#   rotate: 0
+
+# background_p5:  # S Cam 6
+#   window_place_x: 1480
+#   window_place_y: 552
+#   window_size_x: 640
+#   window_size_y: 490
+#   flip: 1
+#   rotate: 0
+
+
+# # --- S series zones (as you provided) ---
+# p0_zone_coords:  # S Cam 1
+#   red:
+#     - [640, 480]
+#     - [630, 0]
+#     - [300, 0]
+#     - [300, 300]
+#     - [500, 480]
+#   orange: []
+#   blue: []
+#   line_thickness: 2
+#   num_zones: 1
+
+
+# p1_zone_coords:  # S Cam 2
+#   red:
+#     - [640, 480]
+#     - [600, 0]
+#     - [0, 0]
+#     - [0, 480]
+#   orange: []
+#   blue: []
+#   line_thickness: 2
+#   num_zones: 1
+
+
+# p2_zone_coords:  # S Cam 3
+#   red:
+#     - [640, 480]
+#     - [600, 0]
+#     - [0, 0]
+#     - [0, 480]
+#   orange: []
+#   blue: []
+#   line_thickness: 2
+#   num_zones: 1
+
+
+# p3_zone_coords:  # S Cam 4
+#   red:
+#     - [640, 480]
+#     - [600, 0]
+#     - [0, 0]
+#     - [0, 480]
+#   orange: []
+#   blue: []
+#   line_thickness: 2
+#   num_zones: 1
+
+
+# p4_zone_coords:  # S Cam 5
+#   red:
+#     - [640, 480]
+#     - [600, 0]
+#     - [0, 0]
+#     - [0, 480]
+#   orange: []
+#   blue: []
+#   line_thickness: 2
+#   num_zones: 1
+
+
+# p5_zone_coords:  # S Cam 6
+#   red:
+#     - [640, 480]
+#     - [600, 0]
+#     - [0, 0]
+#     - [0, 480]
+#   orange: []
+#   blue: []
+#   line_thickness: 2
+#   num_zones: 1
+
+#   
